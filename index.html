@@ -35,10 +35,10 @@ h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:500;lett
 .carousel{opacity:0;animation:riseIn .7s 3.15s forwards}
 /* Aeropuerto real de fondo en portada: elegante, tenue y visible */
 .hero .wrap{position:relative;z-index:2}
-.heroAirport{position:absolute;z-index:0;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%;opacity:0;pointer-events:none;user-select:none;filter:saturate(.72) contrast(.96) brightness(1.08);animation:airportFade 1.8s .25s ease forwards}
-.hero:after{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.52) 42%,rgba(247,249,250,.30) 72%,rgba(237,244,245,.45) 100%),linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.08) 48%,rgba(255,255,255,.62) 100%)}
-@keyframes airportFade{to{opacity:.28}}
-@media(max-width:700px){.heroAirport{object-position:center 34%;filter:saturate(.78) contrast(.98) brightness(1.06);animation-name:airportFadeMobile}.hero:after{background:linear-gradient(180deg,rgba(255,255,255,.62) 0%,rgba(255,255,255,.42) 42%,rgba(255,255,255,.62) 100%)}@keyframes airportFadeMobile{to{opacity:.25}}}
+.heroAirport{position:absolute;z-index:0;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%;opacity:0;pointer-events:none;user-select:none;filter:saturate(.45) contrast(.88) brightness(1.16);animation:airportFade 1.8s .25s ease forwards}
+.hero:after{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(255,255,255,.86) 0%,rgba(255,255,255,.78) 42%,rgba(247,249,250,.70) 72%,rgba(237,244,245,.78) 100%),linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.08) 48%,rgba(255,255,255,.62) 100%)}
+@keyframes airportFade{to{opacity:.06}}
+@media(max-width:700px){.heroAirport{object-position:center 34%;filter:saturate(.48) contrast(.90) brightness(1.15);animation-name:airportFadeMobile}.hero:after{background:linear-gradient(180deg,rgba(255,255,255,.78) 0%,rgba(255,255,255,.66) 42%,rgba(255,255,255,.80) 100%)}@keyframes airportFadeMobile{to{opacity:.05}}}
 /* Portada premium */
 .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 10% 6%,rgba(214,190,143,.20),transparent 30%),radial-gradient(circle at 94% 14%,rgba(15,122,132,.10),transparent 34%),linear-gradient(135deg,#ffffff 0%,#f7f9fa 58%,#edf4f5 100%);padding:18px 0 38px}
 .hero:before{content:"";position:absolute;z-index:3;inset:14px;border:1px solid rgba(176,141,87,.28);border-radius:28px;pointer-events:none}
